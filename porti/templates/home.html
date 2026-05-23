@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Devadathan K | Cyber Security Analyst</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background:#000;
+            color:white;
+            overflow-x:hidden;
+        }
+
+        /* Background Graffiti Effect */
+        body::before{
+            content:"";
+            position:fixed;
+            width:100%;
+            height:100%;
+            background:
+                radial-gradient(circle at 20% 20%, rgba(255,215,0,0.15), transparent 25%),
+                radial-gradient(circle at 80% 30%, rgba(255,255,0,0.1), transparent 25%),
+                radial-gradient(circle at 40% 70%, rgba(255,215,0,0.12), transparent 25%);
+            z-index:-2;
+        }
+
+        .graffiti{
+            position:fixed;
+            inset:0;
+            background-image:url('https://www.transparenttextures.com/patterns/asfalt-dark.png');
+            opacity:0.25;
+            z-index:-1;
+        }
+
+        header{
+            width:100%;
+            padding:25px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            border-bottom:2px solid #ffd000;
+            background:rgba(0,0,0,0.6);
+            backdrop-filter:blur(6px);
+        }
+
+        .logo{
+            font-size:2rem;
+            font-weight:bold;
+            color:#ffd000;
+            font-family:'Bebas Neue', cursive;
+            letter-spacing:3px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:25px;
+            transition:0.3s;
+            font-weight:500;
+        }
+
+        nav a:hover{
+            color:#ffd000;
+        }
+
+        .hero{
+            min-height:90vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding:50px 8%;
+        }
+
+        .hero-content{
+            max-width:700px;
+        }
+
+        .tag{
+            display:inline-block;
+            padding:10px 18px;
+            border:2px solid #ffd000;
+            border-radius:40px;
+            color:#ffd000;
+            margin-bottom:20px;
+            font-size:0.9rem;
+            letter-spacing:1px;
+        }
+
+        h1{
+            font-size:5rem;
+            line-height:1;
+            margin-bottom:20px;
+            font-family:'Bebas Neue', cursive;
+            letter-spacing:4px;
+            color:#ffd000;
+            text-shadow:
+                3px 3px 0px #111,
+                6px 6px 0px #444;
+        }
+
+        h2{
+            font-size:1.8rem;
+            margin-bottom:20px;
+            color:white;
+        }
+
+        p{
+            color:#d6d6d6;
+            line-height:1.8;
+            margin-bottom:30px;
+            font-size:1rem;
+        }
+
+        .buttons{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .btn{
+            padding:14px 30px;
+            border:none;
+            text-decoration:none;
+            font-weight:600;
+            transition:0.3s;
+            cursor:pointer;
+            border-radius:10px;
+        }
+
+        .btn-yellow{
+            background:#ffd000;
+            color:black;
+        }
+
+        .btn-yellow:hover{
+            background:white;
+            transform:translateY(-3px);
+        }
+
+        .btn-outline{
+            border:2px solid #ffd000;
+            color:#ffd000;
+            background:transparent;
+        }
+
+        .btn-outline:hover{
+            background:#ffd000;
+            color:black;
+            transform:translateY(-3px);
+        }
+
+        .stats{
+            margin-top:50px;
+            display:flex;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:#111;
+            border:1px solid #333;
+            padding:25px;
+            border-radius:20px;
+            width:180px;
+            transition:0.3s;
+            position:relative;
+            overflow:hidden;
+        }
+
+        .card::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:4px;
+            background:#ffd000;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            border-color:#ffd000;
+        }
+
+        .card h3{
+            font-size:2rem;
+            color:#ffd000;
+            margin-bottom:10px;
+        }
+
+        .card p{
+            margin:0;
+            color:#bbb;
+        }
+
+        @media(max-width:768px){
+
+            h1{
+                font-size:3.5rem;
+            }
+
+            h2{
+                font-size:1.3rem;
+            }
+
+            header{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav a{
+                margin:0 10px;
+            }
+
+            .stats{
+                justify-content:center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="graffiti"></div>
+
+<header>
+    <div class="logo">DEVADATHAN K</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+        <a href="#">Skills</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="tag">
+            CYBER SECURITY ANALYST
+        </div>
+
+        <h1>SECURE.<br>DEFEND.<br>DOMINATE.</h1>
+
+        <h2>
+            Hi, I'm Devadathan K
+        </h2>
+
+        <p>
+            I am a passionate Cyber Security Analyst with 5 years of experience
+            in protecting digital infrastructures, identifying vulnerabilities,
+            and building secure systems. I specialize in threat analysis,
+            penetration testing, network security, and cyber defense strategies.
+        </p>
+
+        <div class="buttons">
+            <a href="#" class="btn btn-yellow">View Projects</a>
+            <a href="#" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="stats">
+
+            <div class="card">
+                <h3>5+</h3>
+                <p>Years Experience</p>
+            </div>
+
+            <div class="card">
+                <h3>100%</h3>
+                <p>Security Focused</p>
+            </div>
+
+            <div class="card">
+                <h3>24/7</h3>
+                <p>Threat Monitoring</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
